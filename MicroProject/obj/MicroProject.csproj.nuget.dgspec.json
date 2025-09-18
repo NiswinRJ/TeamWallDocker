@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\TeamCollabWall\\MicroProject\\MicroProject.csproj": {}
+    "D:\\Hash\\TeamCollabWall\\MicroProject\\MicroProject.csproj": {}
   },
   "projects": {
-    "D:\\TeamCollabWall\\MicroProject\\MicroProject.csproj": {
+    "D:\\Hash\\TeamCollabWall\\MicroProject\\MicroProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\TeamCollabWall\\MicroProject\\MicroProject.csproj",
+        "projectUniqueName": "D:\\Hash\\TeamCollabWall\\MicroProject\\MicroProject.csproj",
         "projectName": "MicroProject",
-        "projectPath": "D:\\TeamCollabWall\\MicroProject\\MicroProject.csproj",
+        "projectPath": "D:\\Hash\\TeamCollabWall\\MicroProject\\MicroProject.csproj",
         "packagesPath": "C:\\Users\\aashik.robinson\\.nuget\\packages\\",
-        "outputPath": "D:\\TeamCollabWall\\MicroProject\\obj\\",
+        "outputPath": "D:\\Hash\\TeamCollabWall\\MicroProject\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

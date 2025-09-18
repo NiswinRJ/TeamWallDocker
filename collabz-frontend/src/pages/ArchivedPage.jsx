@@ -131,7 +131,7 @@ export default function ArchivedPage() {
                         <img
                           src={toImg(m.url)}
                           alt={m.caption || "attachment"}
-                          className="w-full h-40 object-cover"
+                          className="w-full h-full object-cover"
                           onError={onImgError}
                         />
                         {m.caption && (

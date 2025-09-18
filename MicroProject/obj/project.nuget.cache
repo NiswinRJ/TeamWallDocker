@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "fjmc5fofEWc=",
+  "dgSpecHash": "EkWUpjGYD8o=",
   "success": true,
-  "projectFilePath": "D:\\TeamCollabWall\\MicroProject\\MicroProject.csproj",
+  "projectFilePath": "D:\\Hash\\TeamCollabWall\\MicroProject\\MicroProject.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\aashik.robinson\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\aashik.robinson\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

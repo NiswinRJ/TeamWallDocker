@@ -436,7 +436,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import UsersTable from "../components/UsersTable";
 import AdminFeed from "../pages/AdminFeed";
-import { toImg, onImgError } from "../lib/img";   // ✅ import helpers
+import { toImg, onImgError } from "../lib/img";   //  import helpers
 
 const API_BASE = "http://localhost:5269";
 
@@ -737,7 +737,7 @@ export default function AdminPage() {
             err={err}
             deletePost={deletePost}
             toImg={toImg}
-            onImgError={onImgError} // ✅ pass helpers into AdminFeed
+            onImgError={onImgError} //  pass helpers into AdminFeed
           />
         )}
         {section === "pending" && (
@@ -758,7 +758,7 @@ export default function AdminPage() {
             bulkApproving={bulkApproving}
             bulkRejecting={bulkRejecting}
             toImg={toImg}
-            onImgError={onImgError} // ✅ pass helpers into PendingList
+            onImgError={onImgError} //  pass helpers into PendingList
           />
         )}
       </main>

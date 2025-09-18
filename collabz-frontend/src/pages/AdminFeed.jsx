@@ -68,7 +68,7 @@ export default function AdminFeed({
 
           {/* Media */}
           {Array.isArray(p.media) && p.media.length > 0 && (
-            <div className="mt-3 grid grid-cols-2 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-3">
               {p.media.map((m, i) => (
                 <img
                   key={i}

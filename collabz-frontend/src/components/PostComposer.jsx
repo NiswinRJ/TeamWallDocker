@@ -186,7 +186,7 @@ export default function PostComposer({ onCreated, onCancel }) {
         <button
           type="submit"
           disabled={!canSubmit || sending}
-          className="bg-blue-600 text-white px-4 py-2 rounded-lg disabled:opacity-60"
+          className="bg-black text-white px-4 py-2 rounded-lg disabled:opacity-60"
         >
           {sending ? "Posting…" : "Post"}
         </button>

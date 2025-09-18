@@ -74,7 +74,7 @@ export default function CommentForm({
         <button
           type="submit"
           disabled={!canSubmit}
-          className="px-3 py-1.5 rounded bg-blue-600 text-white text-sm hover:bg-blue-700 disabled:opacity-60"
+          className="px-3 py-1.5 rounded bg-black text-white text-sm hover:bg-black disabled:opacity-60"
         >
           {submitting ? "Posting…" : "Post comment"}
         </button>

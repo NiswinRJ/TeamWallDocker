@@ -40,7 +40,7 @@ public class WallHub : Hub
         await base.OnConnectedAsync();
     }
 
-    // 🔥 NEW: clean up groups on disconnect
+    // clean up groups on disconnect
     public override async Task OnDisconnectedAsync(Exception? exception)
     {
         var userId = Context.User?.FindFirst(ClaimTypes.NameIdentifier)?.Value

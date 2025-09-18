@@ -144,7 +144,7 @@ export default function RegisterPage() {
   return (
     <div className="min-h-screen bg-slate-50 flex items-center justify-center p-6">
       <div className="w-full max-w-lg bg-white rounded-2xl shadow p-8 relative">
-        <h1 className="text-3xl font-extrabold text-blue-700 text-center">
+        <h1 className="text-3xl font-extrabold text-black text-center">
           Create your CollabZ account
         </h1>
 
@@ -280,9 +280,12 @@ export default function RegisterPage() {
           <button
             type="submit"
             disabled={!isFormValid || submitting}
-            className={`w-full py-2 rounded-lg text-white transition
-            ${!isFormValid || submitting ? "bg-blue-400 cursor-not-allowed" : "bg-blue-600 hover:bg-blue-700"}
-          `}
+            className={`w-full py-2 rounded-lg text-white border-2 font-bold transition-all duration-300 ease-in-out
+              ${!isFormValid || submitting
+                ? "bg-black cursor-not-allowed opacity-60"
+                : "bg-black hover:bg-white hover:text-black hover:border-2 hover:border-black"}
+            `}
+
           >
             {submitting ? "Creating…" : "Create account"}
           </button>

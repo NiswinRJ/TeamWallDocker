@@ -7,7 +7,7 @@ export default function ForgotPasswordPage() {
   const [sent, setSent] = useState(false);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
-  const [toast, setToast] = useState(""); // 👈 toast text
+  const [toast, setToast] = useState(""); //  toast text
 
   // Auto-hide toast after 2s
   useEffect(() => {
@@ -34,7 +34,7 @@ export default function ForgotPasswordPage() {
       }
 
       setSent(true);
-      setToast("Reset link sent to your email"); // 👈 show toast
+      setToast("Reset link sent to your email"); //show toast
     } catch {
       setError("Network error. Try again.");
     } finally {
@@ -52,12 +52,13 @@ export default function ForgotPasswordPage() {
       )}
 
       <div className="w-full max-w-md bg-white shadow rounded-2xl p-8">
-        <h1 className="text-2xl font-bold text-blue-700 mb-4">
-          Forgot Password
+        <h1 className="text-2xl font-bold text-black mb-4">
+          <b>Forgot Password</b>
+          <br />
         </h1>
 
         {sent ? (
-          <div className="text-green-600">
+          <div className="text-black">
             A reset link has been sent to your Email.
           </div>
         ) : (
@@ -83,8 +84,8 @@ export default function ForgotPasswordPage() {
               disabled={loading}
               className={`w-full py-2 rounded-lg text-white transition ${
                 loading
-                  ? "bg-blue-400 cursor-not-allowed"
-                  : "bg-blue-600 hover:bg-blue-700"
+                  ? "bg-black opacity-50 cursor-not-allowed"
+                  : "bg-black hover:bg-white hover:text-black hover:border-black border-2"
               }`}
             >
               {loading ? "Sending reset link…" : "Send reset link"}

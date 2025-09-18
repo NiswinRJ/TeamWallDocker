@@ -220,7 +220,7 @@ export default function FeedPage() {
           <div className="mb-4">
             <Link
               to="/admin"
-              className="text-sm font-medium text-blue-600 hover:underline"
+              className="text-sm font-medium text-black hover:underline"
             >
               View Admin Dashboard →
             </Link>
@@ -308,7 +308,7 @@ export default function FeedPage() {
 
                 {/* Media */}
                 {Array.isArray(p.media) && p.media.length > 0 && (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-2">
+                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-3">
                     {p.media.map((m, idx) => (
                       <div
                         key={idx}
@@ -367,14 +367,15 @@ export default function FeedPage() {
                       {p.isPinned ? (
                         <button
                           onClick={() => unpinPost(p.id)}
-                          className="text-sm px-3 py-1.5 rounded bg-amber-100 text-amber-800 hover:bg-amber-200"
+                          className="text-sm px-3 py-1.5 rounded bg-amber-100 text-amber-800 hover:bg-amber-500 hover:text-white transition-colors duration-300 ease-in-out"
                         >
                           Unpin
                         </button>
                       ) : (
                         <button
                           onClick={() => pinPost(p.id)}
-                          className="text-sm px-3 py-1.5 rounded bg-amber-600 text-white hover:bg-amber-700"
+                          className="text-sm px-3 py-1.5 rounded bg-amber-100 text-amber-800 hover:bg-amber-500 hover:text-white transition-colors duration-300 ease-in-out"
+
                         >
                           Pin
                         </button>

@@ -148,7 +148,8 @@ public class AuthController : ControllerBase
             await _email.SendAsync(
                 user.Email!,
                 "Your password was changed",
-                "<p>If this wasn't you, contact support.</p>",
+                
+                "<p>Your password has been changed.If this wasn't you, contact support.</p>",
                 ct
             );
         }

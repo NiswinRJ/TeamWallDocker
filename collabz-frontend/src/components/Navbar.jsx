@@ -19,7 +19,7 @@ export default function Navbar({ onAddPost }) {
       ? "text-black bg-white"
       : "text-white/80 hover:text-white hover:bg-white-700/40";
 
-  // 🔐 Manager flag (supports a few common shapes)
+  //  Manager flag (supports a few common shapes)
   const isManager =
     user?.role === "Manager" ||
     (Array.isArray(user?.roles) && user.roles.includes("Manager")) ||
@@ -62,15 +62,15 @@ export default function Navbar({ onAddPost }) {
               <b>Profile</b>
             </Link>
 
-            {/* 📊 Managers-only link */}
-            {isManager && (
+            {/*  Managers-only link */}
+            {/* {isManager && (
               <Link
                 to="/manager/reports"
                 className={`px-3 py-1.5 rounded-md text-sm ${isActive("/manager/reports")}`}
               >
                 Weekly Reports
               </Link>
-            )}
+            )} */}
           </nav>
 
           {/* User */}

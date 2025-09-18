@@ -13,13 +13,13 @@ export default function ConfirmModal({ open, title, message, onConfirm, onCancel
         <div className="mt-6 flex justify-end gap-3">
           <button
             onClick={onCancel}
-            className="px-4 py-2 rounded bg-slate-200 text-slate-700 hover:bg-slate-300"
+            className="px-4 py-2 rounded bg-slate-200 text-slate-700 hover:bg-slate-300 transition-colors duration-300 ease-in-out"
           >
             Cancel
           </button>
           <button
             onClick={onConfirm}
-            className="px-4 py-2 rounded bg-blue-600 text-white hover:bg-blue-700"
+            className="px-4 py-2 rounded bg-red-600 text-white hover:bg-red-700 transition-colors duration-300 ease-in-out"
           >
             Confirm
           </button>

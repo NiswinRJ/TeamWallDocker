@@ -1,0 +1,1 @@
+MR7D:\Hash\TeamCollabWall\MicroProject\MicroProject.csproj¢net9.0òCSharp13

@@ -61,7 +61,7 @@ export default function LoginPage() {
   return (
     <div className="min-h-screen bg-slate-50 flex items-center justify-center p-6">
       <div className="w-full max-w-md bg-white shadow rounded-2xl p-8">
-        <h1 className="text-2xl font-bold text-blue-700 text-center mb-6">
+        <h1 className="text-2xl font-bold text-black text-center mb-6">
           Sign in to CollabZ
         </h1>
 
@@ -105,18 +105,19 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={submitting}
-            className="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 disabled:opacity-60"
+            className="w-full bg-black text-white font-bold py-2 rounded-lg border-2 border-transparent hover:bg-white hover:text-black hover:border-black transition-all duration-300 ease-in-out disabled:opacity-60"
+
           >
             {submitting ? "Signing in…" : "Sign in"}
           </button>
         </form>
         <div className="mt-4 flex items-center justify-between text-sm text-gray-600">
-          <a href="/forgot-password" className="text-blue-600 hover:underline">
+          <a href="/forgot-password" className="text-blue-700 hover:underline">
             Forgot your password?
           </a>
           <span>
             Don’t have an account?{" "}
-            <a href="/register" className="text-blue-600 hover:underline">
+            <a href="/register" className="text-blue-700 hover:underline">
               Register
             </a>
           </span>
